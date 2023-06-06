@@ -2,14 +2,25 @@ Welcome to the Semana10 wiki!
 
 https://app.genmymodel.com/api/projects/_bzDe0P_pEe2JlLbgf0QSMg/diagrams/_bzEF4v_pEe2JlLbgf0QSMg/svg
 
-### Hay una clase  Serie que tiene sus atributos, tiene una composición con la clase Persona  porque si no hay personas como Actor o Director no hay Series 
-o si no hay Series en este caso no hay Director o Actor 
+tenemos una Clase llamada Serie que tiene  relacion de composición con la Clase Persona 
+con una multiplicidad de 0 a muchos tanto como en Serie  y Persona
+La clase serie tiene una composición de Persona porque las series necesitan si o si de personas que vean las series
+mientras las series están en la plataforma pueden tener de 0 a muchas personas que las vean 
 
-de la clase Personas hay una herencia Actor y Director porque los dos llevan los mismos atributos 
-entonces Personas seria clase padre 
+La clase persona hace una herencia con las clases actor y director, es una herencia porque manejan los mismos atributos
 
-la clase conjuntoEpisodios tiene una agregación con Serie porque con la destrucción de conjuntoEpisodios no destruye a Serie pude existir la clase serie sin la clase conjuntoEpisodios  así ocurre con plataforma y categorías 
+la clase Episodio tiene una composición con la clase Serie 
+porque la Series necesitan de los episodios para ser series 
+y va de una serie a muchos episodios  
 
- y la clase planes tienen una agregacion con la clase plataforma porque cada plataforma tiene planes de tiempo y de cobro 
-pero si deja de existir planes no elimina la clase plataforma 
+
+
+la clase Categoría tiene una asociación con la clase Serie las series pueden tener categorías terror, drama etc
+y la multiplicidad es de 0  a muchas categorías como de 0 a muchas Series 
+
+Serie tiene una composición de la clase Plataforma porque las Series necesitan de plataformas para que las personas puedan verlas 
+y tiene una multiplicidad de 1 serie a muchas personas 
+
+y plan tiene una agregación de plataforma porque plan necesita de plataforma para que la gente pueda comprarlos 
+pero si no hay planes las series podrían ser gratuitas y es de una plataforma a muchos planes  
 
